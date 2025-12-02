@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<title>Catalogue - Our Aviation Shop</title>
+
+<style>
+    body {
+        background: linear-gradient(to bottom, #eef3ff, #dae2f0);
+        font-family: Arial, Helvetica, sans-serif;
+        color: #000;
+        margin: 0;
+        padding: 0;
+    }
+
+    header {
+        background: linear-gradient(to right, #00264d, #004080);
+        color: white;
+        padding: 30px;
+        text-align: center;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    }
+
+    h1, h2 {
+        text-align: center;
+        color: #003366;
+    }
+
+    .section-title {
+        margin-top: 40px;
+        font-size: 26px;
+        text-transform: uppercase;
+        letter-spacing: 2px;
+    }
+
+    /* CARD KATALOG */
+    .catalog-card {
+        width: 80%;
+        margin: 40px auto;
+        background: white;
+        border-radius: 12px;
+        overflow: hidden;
+        box-shadow: 0 8px 18px rgba(0,0,0,0.15);
+        animation: fadeIn 0.7s ease;
+    }
+
+    @keyframes fadeIn {
+        from {opacity: 0; transform: translateY(20px);}
+        to {opacity: 1; transform: translateY(0);}
+    }
+
+    .catalog-card:hover {
+        transform: scale(1.02);
+        transition: 0.3s;
+        box-shadow: 0 12px 24px rgba(0,0,0,0.25);
+    }
+
+    .catalog-imgbox {
+        background: #e0e0e0;
+        text-align: center;
+        padding: 10px;
+    }
+
+    .catalog-imgbox img {
+        width: 100%;
+        height: auto;
+        border-radius: 8px;
+    }
+
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        background: white;
+    }
+
+    th {
+        background: #0066cc;
+        padding: 12px;
+        font-size: 18px;
+        color: #fff;
+        letter-spacing: 1px;
+    }
+
+    td {
+        padding: 10px 12px;
+        border-bottom: 1px solid #ddd;
+        background: #fafafa;
+    }
+
+    td:nth-child(1) {
+        font-weight: bold;
+        width: 35%;
+        background: #f0f6ff;
+    }
+
+    .price {
+        font-weight: bold;
+        color: #990000;
+        font-size: 18px;
+    }
+
+    footer {
+        margin-top: 50px;
+        text-align: center;
+        padding: 20px;
+        background: #002b55;
+        color: #e0edff;
+        font-weight: bold;
+        box-shadow: 0 -4px 10px rgba(0,0,0,0.3);
+    }
+.style2 {font-size: 36px}
+.style3 {color: #0000CC}
+</style>
+
+</head>
+
+<body>
+
+<header>
+  <h1>Aircraft Catalogue</h1>
+</header>
+
+<!-- ======================= PROPELLER SECTION ======================= -->
+<h2 class="section-title">Pesawat Bermesin Piston</h2>
+
+<!-- Fw 190A-8 -->
+<div class="catalog-card">
+<div class="catalog-imgbox"><img src="Images/Fw_190_A8_Wagner.jpg"></div>
+<table>
+<tr><th colspan="2">Fw 190A-8</th></tr>
+<tr><td>Asal Negara</td><td>Jerman</td></tr>
+<tr><td>Mesin</td><td>BMW 801 D-2 radial engine (1,700 hp)</td></tr>
+<tr><td>Kecepatan Maksimum</td><td>656 km/h</td></tr>
+<tr><td>Jangkauan</td><td>800 km</td></tr>
+<tr><td>Persenjataan</td><td>4 × 20 mm MG 151 cannon, 2 × 13 mm MG 131 machine guns</td></tr>
+<tr><td>Harga</td><td class="price">$1,250,000/Rp20.000.000.000</td></tr>
+</table>
+</div>
+
+<!-- P-40E -->
+<div class="catalog-card">
+<div class="catalog-imgbox"><img src="Images/P-40 Warhawk.jpg"></div>
+<table>
+<tr><th colspan="2">Curtiss P-40E Warhawk</th></tr>
+<tr><td>Asal Negara</td><td>Amerika Serikat</td></tr>
+<tr><td>Mesin</td><td>Allison V-1710-39 V-12 (1,150 hp)</td></tr>
+<tr><td>Kecepatan Maksimum</td><td>580 km/h</td></tr>
+<tr><td>Jangkauan</td><td>1,100 km</td></tr>
+<tr><td>Persenjataan</td><td>6 × 12.7 mm Browning machine guns</td></tr>
+<tr><td>Harga</td><td class="price">$950,000/Rp15.925.800.000</td></tr>
+</table>
+</div>
+
+<!-- Spitfire -->
+<div class="catalog-card">
+<div class="catalog-imgbox"><img src="Images/Supermarine Spitfire.png"></div>
+<table>
+<tr><th colspan="2">Supermarine Spitfire Mk XIV</th></tr>
+<tr><td>Asal Negara</td><td>Inggris</td></tr>
+<tr><td>Mesin</td><td>Rolls-Royce Griffon 65 V12 (2,050 hp)</td></tr>
+<tr><td>Kecepatan Maksimum</td><td>717 km/h</td></tr>
+<tr><td>Jangkauan</td><td>760 km</td></tr>
+<tr><td>Persenjataan</td><td>2 × 20 mm Hispano cannon, 2 × 12.7 mm machine guns</td></tr>
+<tr><td>Harga</td><td class="price">$1,500,000/Rp25.146.000.000</td></tr>
+</table>
+</div>
+
+<!-- B-17G -->
+<div class="catalog-card">
+<div class="catalog-imgbox"><img src="Images/B-17G.jpg"></div>
+<table>
+<tr><th colspan="2">Boeing B-17G Flying Fortress</th></tr>
+<tr><td>Asal Negara</td><td>Amerika Serikat</td></tr>
+<tr><td>Mesin</td><td>4 × Wright R-1820-97 Cyclone radial (1,200 hp masing-masing)</td></tr>
+<tr><td>Kecepatan Maksimum</td><td>462 km/h</td></tr>
+<tr><td>Jangkauan</td><td>3,200 km</td></tr>
+<tr><td>Persenjataan</td><td>13 × 12.7 mm Browning machine guns</td></tr>
+<tr><td>Harga</td><td class="price">$3,800,000</td></tr>
+</table>
+</div>
+
+<!-- Zero -->
+<div class="catalog-card">
+<div class="catalog-imgbox"><img src="Images/A6M Zero.jpg"></div>
+<table>
+<tr><th colspan="2">Mitsubishi A6M Zero</th></tr>
+<tr><td>Asal Negara</td><td>Jepang</td></tr>
+<tr><td>Mesin</td><td>Nakajima Sakae 12 radial (940 hp)</td></tr>
+<tr><td>Kecepatan Maksimum</td><td>533 km/h</td></tr>
+<tr><td>Jangkauan</td><td>1,870 km</td></tr>
+<tr><td>Persenjataan</td><td>2 × 7.7 mm machine guns, 2 × 20 mm cannon</td></tr>
+<tr><td>Harga</td><td class="price">$1,100,000</td></tr>
+</table>
+</div>
+
+<!-- YAK-3 -->
+<div class="catalog-card">
+<div class="catalog-imgbox"><img src="Images/YaK-3.jpg"></div>
+<table>
+<tr><th colspan="2">Yakovlev YaK-3</th></tr>
+<tr><td>Asal Negara</td><td>Uni Soviet</td></tr>
+<tr><td>Mesin</td><td>Klimov VK-105PF V12 (1,290 hp)</td></tr>
+<tr><td>Kecepatan Maksimum</td><td>655 km/h</td></tr>
+<tr><td>Jangkauan</td><td>650 km</td></tr>
+<tr><td>Persenjataan</td><td>1 × 20 mm cannon, 2 × 12.7 mm machine guns</td></tr>
+<tr><td>Harga</td><td class="price">$1,000,000</td></tr>
+</table>
+</div>
+
+
+<!-- ======================= PREMIUM JET SECTION ======================= -->
+
+<h2 class="section-title">Pesawat Jet Premium (Membership Only)</h2>
+
+<!-- Me 262 -->
+<div class="catalog-card">
+<div class="catalog-imgbox"><img src="Images/Me-262.jpg"></div>
+<table>
+<tr><th colspan="2">Messerschmitt Me-262 Schwalbe</th></tr>
+<tr><td>Asal Negara</td><td>Jerman</td></tr>
+<tr><td>Mesin</td><td>2 × Junkers Jumo 004B turbojet (900 kgf masing-masing)</td></tr>
+<tr><td>Kecepatan Maksimum</td><td>870 km/h</td></tr>
+<tr><td>Jangkauan</td><td>1,050 km</td></tr>
+<tr><td>Persenjataan</td><td>4 × 30 mm MK 108 cannon</td></tr>
+<tr><td>Harga</td><td class="price">$4,500,000</td></tr>
+</table>
+</div>
+
+<!-- P-80 -->
+<div class="catalog-card">
+<div class="catalog-imgbox"><img src="Images/P-80.jpg"></div>
+<table>
+<tr><th colspan="2">Lockheed P-80 Shooting Star</th></tr>
+<tr><td>Asal Negara</td><td>Amerika Serikat</td></tr>
+<tr><td>Mesin</td><td>Allison J33-A-35 turbojet (2,460 kgf dorongan)</td></tr>
+<tr><td>Kecepatan Maksimum</td><td>965 km/h</td></tr>
+<tr><td>Jangkauan</td><td>1,600 km</td></tr>
+<tr><td>Persenjataan</td><td>6 × 12.7 mm Browning machine guns</td></tr>
+<tr><td>Harga</td><td class="price">$5,000,000</td></tr>
+</table>
+</div>
+
+<!-- MiG-9 -->
+<div class="catalog-card">
+<div class="catalog-imgbox"><img src="Images/mig-9-s.gif"></div>
+<table>
+<tr><th colspan="2">Mikoyan-Gurevich MiG-9 Fargo</th></tr>
+<tr><td>Asal Negara</td><td>Uni Soviet</td></tr>
+<tr><td>Mesin</td><td>2 × RD-20 turbojet (900 kgf masing-masing)</td></tr>
+<tr><td>Kecepatan Maksimum</td><td>910 km/h</td></tr>
+<tr><td>Jangkauan</td><td>800 km</td></tr>
+<tr><td>Persenjataan</td><td>1 × 37 mm N-37 cannon, 2 × 23 mm NS-23 cannon</td></tr>
+<tr><td>Harga</td><td class="price">$4,800,000</td></tr>
+</table>
+</div>
+
+<span class="style3">
+<footer><span class="style2">
+  Selesai browsing? Belanja sekarang!
+</span></footer>
+</span>
+
+</body>
+</html>

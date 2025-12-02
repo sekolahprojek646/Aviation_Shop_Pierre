@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Aviation Shop – Clean Catalogue</title>
+
+<style>
+    body {
+        margin: 0;
+        background: #f5f7fa;
+        font-family: "Segoe UI", Arial, sans-serif;
+    }
+
+    header {
+        background: #002b55;
+        padding: 25px;
+        text-align: center;
+        color: #fff;
+        font-size: 30px;
+        font-weight: bold;
+        letter-spacing: 1px;
+        box-shadow: 0 3px 12px rgba(0,0,0,0.2);
+    }
+
+    .section-title {
+        margin: 50px 0 20px;
+        text-align: center;
+        font-size: 28px;
+        font-weight: 600;
+        color: #003366;
+    }
+
+    /* PRODUCT GRID */
+    .container {
+        width: 90%;
+        margin: auto;
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 26px;
+        padding-bottom: 60px;
+    }
+
+    .card {
+        background: #ffffff;
+        border-radius: 14px;
+        overflow: hidden;
+        text-align: center;
+        box-shadow: 0 4px 14px rgba(0,0,0,0.12);
+        transition: 0.25s ease;
+    }
+
+    .card:hover {
+        transform: translateY(-6px);
+        box-shadow: 0 8px 20px rgba(0,0,0,0.18);
+    }
+
+    /* IMAGE BOX (ANTI-STRETCH) */
+    .img-box {
+        width: 100%;
+        height: 220px;
+        background: #e2e6ea;       /* sama seperti katalog Anda */
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        overflow: hidden;
+    }
+
+    .img-box img {
+        max-width: 100%;
+        max-height: 100%;
+        object-fit: contain;       /* agar tidak stretched */
+    }
+
+    .name {
+        font-size: 20px;
+        font-weight: bold;
+        margin: 15px 0 5px;
+        color: #002b55;
+    }
+
+    .price {
+        font-size: 22px;
+        font-weight: bold;
+        color: #b30000;
+        margin-bottom: 15px;
+    }
+
+    .buy-btn {
+        display: inline-block;
+        padding: 10px 20px;
+        background: #0066cc;
+        color: white;
+        border-radius: 8px;
+        text-decoration: none;
+        font-size: 16px;
+        font-weight: bold;
+        margin-bottom: 20px;
+        transition: 0.25s;
+    }
+
+    .buy-btn:hover {
+        background: #004c99;
+    }
+
+    footer {
+        background: #002b55;
+        color: #d9e7ff;
+        padding: 20px;
+        text-align: center;
+        margin-top: 40px;
+        font-size: 18px;
+    }
+
+</style>
+</head>
+
+<body>
+
+<header>Aviation Shop – Aircraft Store</header>
+
+<!-- ======================= PISTON SECTION ======================= -->
+<div class="section-title">Pesawat Bermesin Piston</div>
+
+<div class="container">
+
+    <div class="card">
+        <div class="img-box">
+            <img src="Images/Fw_190_A8_Wagner.jpg">
+        </div>
+        <div class="name">Fw 190A-8</div>
+        <div class="price">$1,250,000</div>
+        <a href="#" class="buy-btn">Beli</a>
+    </div>
+
+    <div class="card">
+        <div class="img-box">
+            <img src="Images/P-40 Warhawk.jpg">
+        </div>
+        <div class="name">Curtiss P-40E Warhawk</div>
+        <div class="price">$950,000</div>
+        <a href="#" class="buy-btn">Beli</a>
+    </div>
+
+    <div class="card">
+        <div class="img-box">
+            <img src="Images/Supermarine Spitfire.png">
+        </div>
+        <div class="name">Supermarine Spitfire Mk XIV</div>
+        <div class="price">$1,500,000</div>
+        <a href="#" class="buy-btn">Beli</a>
+    </div>
+
+    <div class="card">
+        <div class="img-box">
+            <img src="Images/B-17G.jpg">
+        </div>
+        <div class="name">Boeing B-17G Flying Fortress</div>
+        <div class="price">$3,800,000</div>
+        <a href="#" class="buy-btn">Beli</a>
+    </div>
+
+    <div class="card">
+        <div class="img-box">
+            <img src="Images/A6M Zero.jpg">
+        </div>
+        <div class="name">Mitsubishi A6M Zero</div>
+        <div class="price">$1,100,000</div>
+        <a href="#" class="buy-btn">Beli</a>
+    </div>
+
+    <div class="card">
+        <div class="img-box">
+            <img src="Images/YaK-3.jpg">
+        </div>
+        <div class="name">Yakovlev YaK-3</div>
+        <div class="price">$1,000,000</div>
+        <a href="#" class="buy-btn">Beli</a>
+    </div>
+
+</div>
+
+<!-- ======================= JET SECTION ======================= -->
+<div class="section-title">Pesawat Jet Premium</div>
+
+<div class="container">
+
+    <div class="card">
+        <div class="img-box">
+            <img src="Images/Me-262.jpg">
+        </div>
+        <div class="name">Messerschmitt Me-262</div>
+        <div class="price">$4,500,000</div>
+        <a href="#" class="buy-btn">Beli</a>
+    </div>
+
+    <div class="card">
+        <div class="img-box">
+            <img src="Images/P-80.jpg">
+        </div>
+        <div class="name">Lockheed P-80 Shooting Star</div>
+        <div class="price">$5,000,000</div>
+        <a href="#" class="buy-btn">Beli</a>
+    </div>
+
+    <div class="card">
+        <div class="img-box">
+            <img src="Images/mig-9-s.gif">
+        </div>
+        <div class="name">Mikoyan-Gurevich MiG-9</div>
+        <div class="price">$4,800,000</div>
+        <a href="#" class="buy-btn">Beli</a>
+    </div>
+
+</div>
+
+<footer>Terima kasih sudah berkunjung ke Aviation Shop!</footer>
+
+</body>
+</html>
